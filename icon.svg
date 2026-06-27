@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <!-- 极简太阳升起(日清) -->
+  <g transform="translate(256 290)">
+    <!-- 太阳主体 -->
+    <circle cx="0" cy="0" r="80" fill="none" stroke="#111111" stroke-width="16"/>
+    <!-- 地平线 -->
+    <line x1="-140" y1="60" x2="140" y2="60" stroke="#111111" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <!-- 光芒(细线) -->
+  <g transform="translate(256 290)" stroke="#111111" stroke-width="10" stroke-linecap="round">
+    <line x1="0" y1="-100" x2="0" y2="-130"/>
+    <line x1="70" y1="-70" x2="92" y2="-92"/>
+    <line x1="100" y1="0" x2="130" y2="0"/>
+    <line x1="-70" y1="-70" x2="-92" y2="-92"/>
+    <line x1="-100" y1="0" x2="-130" y2="0"/>
+  </g>
+</svg>

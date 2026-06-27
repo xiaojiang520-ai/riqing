@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 构建产物
+build/
+dist/
+*.apk
+*.aab
+*.ipa
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+
+# 环境
+.env
+.env.local
+
+# 测试
+coverage/
+.nyc_output/
